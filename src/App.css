@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Trajan Pro';
+  src: url('/fonts/TrajanPro-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'Trajan Pro';
+  font-weight: bold;
+  src: url('/fonts/TrajanPro-Bold.otf');
+}
+
+:root {
+  font-family: 'Trajan Pro';
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  color: #ffffff;
+  background-color: #1d1d1d;
+
+  background-image: url("/Voidheart_menu_BG.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  cursor: url(http://www.rw-designer.com/cursor-extern.php?id=228788), auto;
+  margin: 0;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Light rays effect - Critical for atmosphere */
+.menu-bg-effect::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 50% 30%, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Custom animations - Critical for premium feel */
+.animate-logo-glow {
+  animation: logo-glow 4s ease-in-out infinite alternate;
+}
+
+@keyframes logo-glow {
+  from {
+    filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.3));
+  }
+
+  to {
+    filter: drop-shadow(0 0 35px rgba(255, 255, 255, 0.7));
+  }
+}
